@@ -17,7 +17,6 @@ Right now I'm finishing my thesis and looking for a developer role starting summ
 
 **Find me:** [LinkedIn](https://www.linkedin.com/in/johanna-gull/) · johanna.gull@proton.me
 
-###
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-plain.svg" height="40" alt="C# logo" />
   <img width="12" />
@@ -35,4 +34,3 @@ Right now I'm finishing my thesis and looking for a developer role starting summ
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo" />
 </div>
-###
